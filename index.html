@@ -290,7 +290,7 @@
 <section class="hero">
   <div class="hero-badge">Installed &amp; already ON</div>
   <h1>Snap Links is installed.<br>It's already <span style="color:#00c853;font-weight:700;">ON</span>.</h1>
-  <p>Hold <kbd>Alt</kbd> + <kbd>left click</kbd> and drag over links &rarr; they open in new tabs.</p>
+  <p>By default, hold <kbd>Alt</kbd> and drag with the <kbd>left mouse button</kbd> around links. Release to open them in background tabs.</p>
 
   <div class="video-wrap" id="videoWrap">
     <video id="demoVideo" src="https://i.imgur.com/XhESFJU.mp4"
@@ -314,7 +314,7 @@
 <section class="try-it" id="try-it">
   <div class="section-label">Try it now</div>
   <h2>Try it right here</h2>
-  <p class="instruction">Hold <strong>Alt</strong> + <strong>left click</strong>, drag around links, release.</p>
+  <p class="instruction">Hold <strong>Alt</strong>, drag around links with the <strong>left mouse button</strong>, then release. Watch the live count as you drag.</p>
   <div class="demo-links">
     <a href="https://en.wikipedia.org/wiki/Open_source" target="_blank">Wikipedia — Open source</a>
     <a href="https://developer.mozilla.org/en-US/" target="_blank">MDN Web Docs</a>
@@ -345,7 +345,7 @@
       </div>
       <div class="pin-step">
         <div class="pin-num">3</div>
-        <div class="pin-text">Snap Links icon appears in your toolbar — click it anytime, or press <kbd>Alt+S</kbd></div>
+        <div class="pin-text">Click the Snap Links icon to open the popup, or press <kbd>Alt+S</kbd> if the shortcut is available.</div>
       </div>
     </div>
     <img class="pin-img" id="pinImg" src="WelcomePage_1_260322.png" alt="Pin Snap Links screenshot">
@@ -357,15 +357,26 @@
   </div>
 </section>
 
-<!-- SECTION 4: TROUBLESHOOTING -->
+<!-- SECTION 4: SETTINGS AND TROUBLESHOOTING -->
 <section class="troubleshoot">
   <div class="troubleshoot-inner">
     <details>
+      <summary>Change how Snap Links works</summary>
+      <ul class="check-list">
+        <li>Use the switch at the top of the popup to pause or resume selection. Choose a destination under <strong>Open in</strong>.</li>
+        <li>Choose <strong>Change gesture</strong> to set the modifier and mouse button. If Alt moves the window, try another modifier or No modifier.</li>
+        <li>In <strong>Settings &amp; help</strong>, use <strong>Include links</strong> to choose Strict (fully inside) or Touch (any overlap). You can also adjust opening speed and turn on selection at browser startup.</li>
+        <li>To use English in the popup, open <strong>Settings &amp; help → Popup language → English</strong> when the language option is available. Browser language is the default.</li>
+        <li>Use <strong>Help &amp; feedback</strong> for the guide, feature vote and feedback form. Keyboard shortcuts can be changed on Chrome’s extension shortcuts page.</li>
+      </ul>
+    </details>
+    <br>
+    <details>
       <summary>If nothing happens</summary>
       <ul class="check-list">
-        <li>Hold <kbd>Alt</kbd> while dragging</li>
+        <li>Check that selection is on and use the gesture shown in the popup. The default is <kbd>Alt</kbd> plus a left-button drag.</li>
         <li>Try on a normal <kbd>https://</kbd> page — not on <kbd>chrome://</kbd> or PDF pages</li>
-        <li>Press <kbd>Alt+S</kbd> and check that the popup shows <strong>Selection is ON</strong></li>
+        <li>Check Chrome’s site access for Snap Links. If Alt moves the window, choose another gesture in the popup.</li>
         <li>Reload the page once and try again</li>
       </ul>
     </details>
@@ -374,7 +385,7 @@
 
 <footer>
   Snap Links &nbsp;·&nbsp;
-  <a href="https://chromewebstore.google.com/detail/snap-links/eojgblbkbnbebmkbecijebkbkbakjhcj" target="_blank">Chrome Web Store</a>
+  <a href="https://chromewebstore.google.com/detail/snap-links/oiecdldkjdkgglinbjniehljnacikmfd" target="_blank" rel="noopener noreferrer">Chrome Web Store</a>
 </footer>
 
 <script>
